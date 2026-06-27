@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Профессиональная страница обо мне. Прошла 0 UX-аудитов из 10." />
+  <title>Кирилл — About.exe (не закрывайте вкладку)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🥋</text></svg>" />
+  <link rel="stylesheet" href="styles/reset.css?v=9" />
+  <link rel="stylesheet" href="styles/main.css?v=9" />
+</head>
+<body>
+  <!-- Бесконечный лоадер. Конечная у него только кнопка. -->
+  <div class="loader-gate" id="loaderGate" role="dialog" aria-modal="true" aria-labelledby="loaderTitle">
+    <div class="loader-gate__window">
+      <p class="loader-gate__system">ABOUT.EXE / ОТДЕЛ ЦИФРОВОЙ ТРЕВОЖНОСТИ</p>
+      <div class="loader" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <h2 class="loader-gate__title" id="loaderTitle">Загружаем профессионализм…</h2>
+      <div class="loader-gate__progress" aria-hidden="true"><span></span></div>
+      <p class="loader-gate__status" id="loaderStatus">99,9%. Осталось примерно навсегда.</p>
+      <button class="btn loader-gate__button" id="loaderDismiss" type="button">
+        Это просто лоадер. Он ничего не делает, но круто крутится. Убираем его?
+      </button>
+      <p class="loader-gate__fineprint">Нажимая кнопку, вы подтверждаете, что умеете нажимать кнопку.</p>
+    </div>
+  </div>
+
+  <!-- Системное предупреждение, которое нельзя закрыть нормально -->
+  <aside class="hazard" id="hazard" role="alert">
+    <span class="hazard__text">⚠ ВНИМАНИЕ: интерфейс может вызвать желание закрыть вкладку. Это нормально.</span>
+    <button class="hazard__close" id="hazardClose" type="button" aria-label="Закрыть">Не закрывать</button>
+  </aside>
+
+  <!-- ===================== FOOTER (он сверху, да) ===================== -->
+  <footer class="footer" id="footer">
+    <p class="footer__legal">
+      © 1997–2049 Кирилл. Все права защищены чёрным поясом.
+      Этот футер находится сверху, потому что внизу было занято навбаром.
+    </p>
+    <nav class="footer__links" aria-label="Бесполезная навигация по футеру">
+      <a href="#" data-noop>Политика конфиденциальности (её нет)</a>
+      <a href="#" data-noop>Карта сайта (одна страница)</a>
+      <a href="#" data-noop>Вакансии (закрыты)</a>
+    </nav>
+    <p class="footer__scrolltop">↑ Чтобы попасть в начало, прокрутите вниз. Логично.</p>
+  </footer>
+
+  <aside class="mobile-damage" aria-hidden="true">
+    <strong>МОБИЛЬНАЯ ВЕРСИЯ 0.0.1</strong>
+    <span>Поверните телефон. Не поможет.</span>
+  </aside>
+
+  <!-- ===================== ШАПКА / HERO ===================== -->
+  <header class="hero">
+    <p class="hero__breadcrumbs">Главная › Главная › Главная › вы здесь › Главная</p>
+    <p class="mobile-only hero__mobile-manual">Проведите пальцем куда-нибудь. Сайт всё равно поедет вниз.</p>
+    <h1 class="hero__title" id="heroTitle">
+      <span class="hero__hi">Здравствуйте, я</span>
+      <span class="hero__name">КИРИЛЛ</span>
+    </h1>
+    <p class="hero__role">
+      frontend-разработчик<sup title="официально">™</sup>,
+      специалист по нанесению интерфейсов
+    </p>
+    <p class="hero__marquee" aria-hidden="true">
+      <span class="hero__marquee-track">
+        серьёзный профессионал • серьёзный профессионал • серьёзный профессионал •
+        серьёзный профессионал • серьёзный профессионал • серьёзный профессионал •
+      </span>
+    </p>
+    <div class="hero__cta">
+      <button class="btn btn--panic" id="contactBtn" type="button">Связаться со мной</button>
+      <button class="btn btn--normalize" id="normalizeBtn" type="button">Сделать нормально</button>
+      <button class="btn btn--theme" id="darkThemeBtn" type="button">Тёмная тема</button>
+    </div>
+    <p class="hero__hint" id="contactHint" hidden>
+      Кнопка уважает ваши границы. Поэтому держит дистанцию.
+    </p>
+  </header>
+
+  <!-- ===================== ОБО МНЕ ===================== -->
+  <section class="about" id="about">
+    <h2 class="section__title section__title--crooked">Обо&nbsp;мне</h2>
+    <p class="about__lead">Этот сайт прошёл <strong>0 UX-аудитов из 10</strong>.</p>
+    <dl class="about__facts" aria-label="Краткое личное дело">
+      <div class="about__fact about__fact--age">
+        <dt>Версия</dt>
+        <dd><strong>22</strong> года <small>релиз стабильный, документации нет</small></dd>
+      </div>
+      <div class="about__fact about__fact--city">
+        <dt>Текущий сервер</dt>
+        <dd><strong>Москва</strong> <small>latency до офиса зависит от метро</small></dd>
+      </div>
+      <div class="about__fact about__fact--origin">
+        <dt>Место сборки</dt>
+        <dd><strong>Пермь</strong> <small>оригинальный production</small></dd>
+      </div>
+    </dl>
+    <div class="about__cols">
+      <p>
+        Я пишу фронтенд так, чтобы он работал. А этот сайт — чтобы он
+        <em>не</em> работал, но красиво. Это называется творческий отпуск
+        от здравого смысла.
+      </p>
+      <p>
+        Я верю в чистый код, осмысленный нейминг и доступность.
+        Ничего из этого вы здесь не увидите — считайте это performance-артом.
+      </p>
+      <p class="about__fineprint">
+        * Каждое слово выше написано с серьёзным лицом. Это и есть шутка.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== ОПЫТ (спрятан за страданием) ===================== -->
+  <section class="experience" id="experience">
+    <h2 class="section__title">Опыт работы</h2>
+    <p class="experience__teaser">
+      Раздел «Опыт» открывается только после осознанного согласия на боль.
+    </p>
+    <button class="btn btn--suffer" id="sufferBtn" type="button">Я готов страдать</button>
+
+    <div class="experience__vault" id="experienceVault" hidden>
+      <p class="experience__subtitle">Места, где я официально открывал VS&nbsp;Code:</p>
+      <ol class="exp-list">
+        <li class="exp-list__item">
+          <span class="exp-list__company">Яндекс</span>
+          <span class="exp-list__role">frontend-разработчик · сейчас</span>
+          <span class="exp-list__note">Двигаю пиксели, которые видят миллионы. Иногда — в нужную сторону.</span>
+        </li>
+        <li class="exp-list__item exp-list__item--upside">
+          <span class="exp-list__company">Т-Банк</span>
+          <span class="exp-list__role">frontend-разработчик · до этого</span>
+          <span class="exp-list__note">Этот блок перевёрнут. Опыт был не перевёрнут, не переживайте.</span>
+        </li>
+        <li class="exp-list__item">
+          <span class="exp-list__company">Уралхим</span>
+          <span class="exp-list__role">frontend-разработчик · ещё раньше</span>
+          <span class="exp-list__note">Делал интерфейсы для химии. Реакции были положительные.</span>
+        </li>
+      </ol>
+      <p class="experience__footnote">
+        Стаж считается в количестве закрытых вкладок Stack Overflow. Точная цифра засекречена.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== СТЕК ===================== -->
+  <section class="skills" id="skills">
+    <h2 class="section__title">Мой стек <span class="skills__sub">(enterprise edition)</span></h2>
+    <p class="skills__intro">
+      <strong>HTML, CSS и немного JavaScript.</strong> Никаких тяжёлых фреймворков:
+      этот сайт ломает UX самостоятельно.
+    </p>
+    <ol class="core-stack" aria-label="Основной технологический стек">
+      <li class="core-stack__item core-stack__item--html">
+        <span class="core-stack__index">01 / ФУНДАМЕНТ</span>
+        <strong>HTML</strong>
+        <p>Структура, в которой footer сверху, navbar снизу, а здравый смысл вынесен за скобки.</p>
+        <span class="core-stack__level">Уверенность: &lt;marquee&gt;100%&lt;/marquee&gt;</span>
+      </li>
+      <li class="core-stack__item core-stack__item--css">
+        <span class="core-stack__index">02 / ВИЗУАЛЬНАЯ УГРОЗА</span>
+        <strong>CSS</strong>
+        <p>Могу поставить div по центру. Могу передумать и повернуть его на 3 градуса.</p>
+        <span class="core-stack__level">Контроль: взаимный</span>
+      </li>
+      <li class="core-stack__item core-stack__item--js">
+        <span class="core-stack__index">03 / НЕМНОГО</span>
+        <strong>JS</strong>
+        <p>Ровно столько, чтобы кнопка убежала, cookies победили, а выход не сработал.</p>
+        <span class="core-stack__level">Количество: подозрительно достаточное</span>
+      </li>
+    </ol>
+    <p class="skills__hint">Технологический выбор подтверждён этим сайтом и несколькими сожалениями.</p>
+  </section>
+
+  <!-- ===================== РЕКЛАМА, КОТОРОЙ НЕ БУДЕТ ===================== -->
+  <aside class="ad-break" aria-label="Невостребованное рекламное место">
+    <span class="ad-break__label">РЕКЛАМА 970×250, НО ХУЖЕ</span>
+    <p><strong>Тут могла быть ваша реклама.</strong> Но никто не захочет размещать её на этом сайте.</p>
+    <button type="button" disabled>Купить размещение за уважение</button>
+  </aside>
+
+  <!-- ===================== БЛОГ ===================== -->
+  <section class="blog" id="blog">
+    <h2 class="section__title">Блог <span class="skills__sub">(второй production)</span></h2>
+    <div class="blog__layout">
+      <div class="blog__copy">
+        <p class="blog__followers"><strong>41 000</strong><span>подписчиков</span></p>
+        <p>
+          Снимаю рилсы про личную жизнь, работу разработчика и всё, что происходит
+          между «быстро поправлю» и внезапным созвоном.
+        </p>
+        <ul class="blog__topics">
+          <li>личная жизнь — без unit-тестов;</li>
+          <li>работа — местами документальная драма;</li>
+          <li>разработка — когда баг уже смешнее, чем страшнее.</li>
+        </ul>
+        <p class="blog__note">41 тысяча человек добровольно нажали «подписаться». Расследование продолжается.</p>
+      </div>
+      <figure class="reel">
+        <div class="reel__topbar"><span>REELS</span><span>● LIVE, НО НЕ СЕЙЧАС</span></div>
+        <video class="reel__video" controls playsinline preload="metadata">
+          <source src="assets/videoaboutme.mp4" type="video/mp4" />
+          Ваш браузер отказался показывать рилс. У него хороший вкус.
+        </video>
+        <figcaption>Один из рилсов. Алгоритмы уже оценивают вашу задержку на кнопке Play.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== ФОТОГРАФИИ ===================== -->
+  <section class="gallery" id="photos">
+    <h2 class="section__title section__title--crooked">Фотодоказательства</h2>
+    <p class="gallery__intro">На случай, если текст выглядел недостаточно подозрительно.</p>
+    <div class="photo-roll" aria-label="Фотографии Кирилла">
+      <figure class="photo-card photo-card--wide">
+        <img src="assets/IMG_0884.jpg" alt="Кирилл в очках смотрит в камеру" loading="lazy" decoding="async" />
+        <figcaption>Фото для Jira, которого Jira не заслужила.</figcaption>
+      </figure>
+      <figure class="photo-card photo-card--lift">
+        <img src="assets/IMG_0885.jpg" alt="Кирилл фотографируется в зеркале лифта" loading="lazy" decoding="async" />
+        <figcaption>Поднимаюсь по карьерной лестнице. Пока на лифте.</figcaption>
+      </figure>
+      <figure class="photo-card photo-card--serious">
+        <img src="assets/IMG_0886.JPG" alt="Чёрно-белая фотография Кирилла в кресле у окна" loading="lazy" decoding="async" />
+        <figcaption>Думаю над названием переменной. 47-я минута.</figcaption>
+      </figure>
+      <figure class="photo-card photo-card--outside">
+        <img src="assets/IMG_0887.JPG" alt="Кирилл улыбается на улице" loading="lazy" decoding="async" />
+        <figcaption>CSS совпал с макетом. Очевидно постановочное фото.</figcaption>
+      </figure>
+    </div>
+    <p class="mobile-only gallery__swipe">← Фотографии тоже листаются боком. Вертикально было бы слишком удобно →</p>
+  </section>
+
+  <!-- ===================== ОТЗЫВЫ ===================== -->
+  <section class="reviews" id="reviews">
+    <h2 class="section__title section__title--crooked">Отзывы коллег</h2>
+    <p class="reviews__rating">Средняя оценка: <strong>4,9</strong> из чего-то</p>
+    <div class="reviews__wall">
+      <blockquote>«Кирилл быстро влился в команду. Потом мы поняли, что он просто молчал на созвонах.»<cite>— коллега, камера выключена</cite></blockquote>
+      <blockquote>«Его pull request заставил нас пересмотреть архитектуру. И профессию.»<cite>— архитектор, бывший</cite></blockquote>
+      <blockquote>«Кирилл умеет работать с legacy. Особенно если сам его написал 20 минут назад.»<cite>— git blame</cite></blockquote>
+      <blockquote>«После его CSS мы впервые начали ценить backend.»<cite>— человек, который видел <code>z-index: 999999</code></cite></blockquote>
+    </div>
+    <p class="mobile-only reviews__swipe">← Свайпайте отзывы вбок. Читать их по порядку запрещено →</p>
+    <button class="btn btn--reviews" id="realReviewsBtn" type="button">Показать настоящие отзывы</button>
+    <p class="reviews__nda" id="realReviews" role="status" hidden>
+      Настоящие отзывы скрыты по NDA и чувству самосохранения.
+    </p>
+  </section>
+
+  <!-- ===================== ЧЁРНЫЙ ПОЯС ===================== -->
+  <section class="belt" id="belt">
+    <h2 class="section__title">Хобби, которое влияет на код-ревью</h2>
+    <div class="belt__card">
+      <div class="belt__band" aria-hidden="true"></div>
+      <p class="belt__claim">
+        12 лет рукопашного боя. <strong>Чёрный пояс.</strong>
+      </p>
+      <p class="belt__note">
+        Это доказательство, что я могу защитить pull&nbsp;request
+        не только словами.
+      </p>
+      <button class="btn btn--belt" id="beltBtn" type="button">Оспорить мой review</button>
+      <p class="belt__verdict" id="beltVerdict" hidden></p>
+    </div>
+  </section>
+
+  <!-- ===================== НАВБАР (он внизу и врёт) ===================== -->
+  <nav class="navbar" id="navbar" aria-label="Главная навигация (не доверяйте ей)">
+    <span class="navbar__brand">меню (живёт здесь)</span>
+    <ul class="navbar__list">
+      <li><a href="#about" data-lies="experience">Контакты</a></li>
+      <li><a href="#skills" data-lies="belt">Главная</a></li>
+      <li><a href="#experience" data-lies="about">Цены</a></li>
+      <li><a href="#belt" data-lies="skills">Выход</a></li>
+      <li><a href="#blog" data-lies="reviews">Блог</a></li>
+      <li><a href="#photos" data-lies="blog">Фото</a></li>
+    </ul>
+    <p class="navbar__disclaimer">Пункты ведут не туда. Это фича.</p>
+  </nav>
+
+  <!-- Куки-баннер на весь экран. Права пользователя тоже на весь экран, но где-то ещё. -->
+  <div class="cookies" id="cookies" role="dialog" aria-modal="true" aria-labelledby="cookieTitle" hidden>
+    <div class="cookies__window">
+      <p class="cookies__eyebrow">ОБЯЗАТЕЛЬНЫЙ ЦЕНТР ДОБРОВОЛЬНОГО СОГЛАСИЯ</p>
+      <h2 id="cookieTitle">Мы ценим вашу приватность. Поэтому заняли весь экран.</h2>
+      <p>Используем куки, ваше внимание и остатки вашей веры в хороший UX.</p>
+      <ul class="cookies__list">
+        <li>необходимые — чтобы сайт был;</li>
+        <li>аналитические — чтобы знать, когда вы сдались;</li>
+        <li>маркетинговые — Кирилл пока не знает зачем, но звучит солидно.</li>
+      </ul>
+      <div class="cookies__actions">
+        <button class="btn" id="cookieAccept" type="button">Принять всё и жить дальше</button>
+        <button class="btn btn--ghost" id="cookieReject" type="button">Настроить отказ от отказа</button>
+      </div>
+      <p class="cookies__legal">Отказаться можно в офисе №404 с 03:14 до 03:15 по нечётным вторникам.</p>
+    </div>
+  </div>
+
+  <!-- Ненужный retention-попап, который уверен, что знает лучше -->
+  <div class="exit-survey" id="exitSurvey" role="dialog" aria-modal="true" aria-labelledby="exitTitle" hidden>
+    <div class="exit-survey__window">
+      <p class="exit-survey__timer">ВРЕМЯ НА САЙТЕ: УЖЕ СЛИШКОМ ДОЛГО</p>
+      <h2 id="exitTitle">Вы уже достаточно посмотрели сайт. Хотите выйти?</h2>
+      <div class="exit-survey__actions">
+        <button class="btn" id="exitYes" type="button">Да, хватит</button>
+        <button class="btn btn--ghost" id="exitNo" type="button">Нет, я потерял контроль</button>
+      </div>
+      <p class="exit-survey__answer" id="exitAnswer" role="status" hidden></p>
+    </div>
+  </div>
+
+  <!-- «Тёмная» тема: белый экран как свет в конце спринта -->
+  <div class="dark-theme-screen" id="darkThemeScreen" role="dialog" aria-modal="true" aria-labelledby="darkThemeTitle" hidden>
+    <h2 id="darkThemeTitle">Тёмная тема включена внутри меня.</h2>
+    <p>Визуальная часть пока в разработке. Как и я.</p>
+    <button id="leaveDarkTheme" type="button">вернуть корпоративный кошмар</button>
+  </div>
+
+  <script src="scripts/hazard.js?v=9"></script>
+  <script src="scripts/runawayButton.js?v=9"></script>
+  <script src="scripts/suffering.js?v=9"></script>
+  <script src="scripts/normalize.js?v=9"></script>
+  <script src="scripts/navbar.js?v=9"></script>
+  <script src="scripts/easterEggs.js?v=9"></script>
+  <script src="scripts/cookies.js?v=9"></script>
+  <script src="scripts/systemDialogs.js?v=9"></script>
+</body>
+</html>
